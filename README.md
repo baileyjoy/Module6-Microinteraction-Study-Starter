@@ -23,3 +23,8 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Established the Midnight Observatory color pallette using CSS custom properties.
 - Updated specimen borders and supporting text colors for the dark theme.
 - Corrected the action link to navigate to the visible Orion section. 
+
+- Styled the Discover Orion action control.
+- Added default, hover, focus-visible, and active states.
+- Added a decorative star using a CSS pseudo element and clip path
+- Added explicit transitions for transform, background color, and box shadow.

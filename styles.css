@@ -61,13 +61,62 @@ footer {
   border-radius: 0.5rem;
 }
 .action {
-  display: inline-block;
-  padding: 0.75rem 1rem; /* TODO: default action surface. */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--brand);
+  color: var(--surface);
+  border: 2px solid var(--brand);
+  border-radius: 0.5rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition:
+    transform 200ms ease,
+    background-color 200ms ease,
+    box-shadow 200ms ease;
 }
+
+/* Decorative Star */
 .action::after {
-  /* TODO: decorative pseudo-element with empty content. */
+  content: "";
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  background: currentColor;
+  clip-path: polygon(
+    50% 0%,
+    61% 39%,
+    100% 50%,
+    61% 61%,
+    50% 100%,
+    39% 61%,
+    0% 50%,
+    39% 39%
+  );
 }
-/* TODO: action hover, focus-visible, and active states with explicit transitions. */
+
+/* Hover State */
+.action:hover{
+  background-color: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(213, 183, 121, 0.3);
+}
+
+/* Keyboard focus state */
+.action:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+  text-decoration: underline;
+}
+
+/* Pressed state */
+.action:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
 .choices {
   margin: 0;
   padding: 0;
