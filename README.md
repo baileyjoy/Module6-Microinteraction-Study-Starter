@@ -11,3 +11,7 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Customized Specimen 01 as an action control for discovering Orion.
 - Used native HTML link to navigate to constellation information.
 - Preserved the semantic section heading and accessible labeling. 
+
+- Created specimen 02 with three constellation choices. 
+- Used native radio buttons, labels, and a fieldset.
+- Grouped the option so only one constellation can be selected. 

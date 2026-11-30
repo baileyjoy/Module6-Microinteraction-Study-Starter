@@ -37,11 +37,43 @@
 
     <section class="specimen" aria-labelledby="selection-heading">
       <p class="specimen-number">Specimen 02</p>
-      <h2 id="selection-heading">Selection and Status</h2>
+      <h2 id="selection-heading">Choose a Constellation</h2>
+
+      <p>
+        Select a constellation to explore during your next night of stargazing.
+      </p>
+
       <fieldset class="choices">
-        <legend>[Question or decision]</legend>
-        <div class="choice"><input type="radio" name="option" id="option-a"><label for="option-a"><span class="choice-title">[Option A]</span><span class="choice-help">[Useful explanation]</span></label></div>
-        <div class="choice"><input type="radio" name="option" id="option-b"><label for="option-b"><span class="choice-title">[Option B]</span><span class="choice-help">[Useful explanation]</span></label></div>
+        <legend>Which constellation would you like to observe?</legend>
+        <div class="choice">
+          <input type="radio" name="constellation" id="orion">
+          <label for="orion">
+            <span class="choice-title">Orion</span>
+            <span class="choice-help">
+              A recognizable constellation known for its three-star belt.
+            </span>
+          </label>
+        </div>
+
+        <div class="choice">
+          <input type="radio" name="constellation" id="cassiopeia">
+          <label for="cassiopeia">
+            <span class="choice-title">Cassiopeia</span>
+            <span class="choice-help">
+              A constellation recognized by its distinctive W shape.
+            </span>
+          </label>
+        </div>
+
+        <div class="choice">
+          <input type="radio" name="constellation" id="ursa-major">
+          <label for="ursa-major">
+            <span class="choice-title">Ursa Major</span>
+            <span class="choice-help">
+              A large constellation containing the Big Dipper.
+            </span>
+          </label>
+        </div>
       </fieldset>
     </section>
 
