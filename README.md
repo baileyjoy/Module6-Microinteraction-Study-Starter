@@ -8,3 +8,6 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 # --- Progress ---
 - Update the page title and introductory header.
 - Established the shared observatory theme. 
+- Customized Specimen 01 as an action control for discovering Orion.
+- Used native HTML link to navigate to constellation information.
+- Preserved the semantic section heading and accessible labeling. 
