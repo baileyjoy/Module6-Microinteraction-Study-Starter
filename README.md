@@ -19,3 +19,7 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Completed Specimen 03 using native HTML details and Summary.
 - Added information about Orion and its three-star belt.
 - Preserved keyboard accessibility without JavaScript.
+
+- Established the Midnight Observatory color pallette using CSS custom properties.
+- Updated specimen borders and supporting text colors for the dark theme.
+- Corrected the action link to navigate to the visible Orion section. 

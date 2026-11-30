@@ -1,10 +1,13 @@
 :root {
-  --brand: #8c1d40;
-  --accent: #ffc627;
-  --ink: #191919;
-  --paper: #fff;
-  --surface: #f4f4f4;
-  --focus: #0077b6;
+  /* Midnight Observatory color palette */
+  --brand: #d5b779;
+  --accent: #f5e8cb;
+  --ink: #f5e8cb;
+  --paper: #223652;
+  --surface: #111d32;
+  --focus: #f5d98b;
+
+  /* Layout variables */
   --max: 72rem;
   --space: 1rem;
 }
@@ -54,7 +57,7 @@ footer {
 .specimen {
   padding: 1.25rem;
   background: var(--paper);
-  border: 1px solid #ccc;
+  border: 1px solid #62728b;
   border-radius: 0.5rem;
 }
 .action {
@@ -86,14 +89,14 @@ footer {
   display: grid;
   gap: 0.1rem;
   padding: 0.75rem;
-  border: 0.15rem solid #777;
+  border: 0.15rem solid #8192ad;
   border-radius: 0.4rem;
 }
 .choice-title {
   font-weight: 700;
 }
 .choice-help {
-  color: #444;
+  color: #d6dce7;
 }
 /* TODO: visible input focus and persistent selected state that is not color-only. */
 summary {
