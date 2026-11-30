@@ -15,3 +15,7 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Created specimen 02 with three constellation choices. 
 - Used native radio buttons, labels, and a fieldset.
 - Grouped the option so only one constellation can be selected. 
+
+- Completed Specimen 03 using native HTML details and Summary.
+- Added information about Orion and its three-star belt.
+- Preserved keyboard accessibility without JavaScript.
