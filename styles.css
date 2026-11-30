@@ -147,6 +147,55 @@ footer {
 .choice-help {
   color: #d6dce7;
 }
+
+/* Specimen 02: Constellation selection */
+/* Smooth visual feedback */
+.choice label {
+  position: relative;
+  padding-right: 3.5rem;
+}
+/* Hover state */
+.choice:hover label {
+  background-color: #304766;
+  border-color: var(--brand);
+  cursor: pointer;
+}
+
+/* Keyboard focus and state */
+.choice input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.choice:has(input:focus-visible) label {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* Selected state */
+.choice:has(input:checked) label {
+  background-color: #304766;
+  border: 3px solid var(--brand);
+  box-shadow: 0 0 12px rgba(213, 183, 121, 0.25);
+}
+
+/* Check mark display when selected: added larger more visible check mark */
+.choice input:checked + label::after{
+  content: " ✔️";
+  position: absolute;
+  right: 1rem;
+  top:50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  background-color: var(--accent);
+  color: var(--surface);
+  border-radius: 50%;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
 /* TODO: visible input focus and persistent selected state that is not color-only. */
 summary {
   cursor: pointer;

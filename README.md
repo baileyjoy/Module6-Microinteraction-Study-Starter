@@ -28,3 +28,8 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Added default, hover, focus-visible, and active states.
 - Added a decorative star using a CSS pseudo element and clip path
 - Added explicit transitions for transform, background color, and box shadow.
+
+- Styled the constellation selection component with hover, focus-visible, and checked states.
+- Added a checkmark to make the selected option easier to identify.
+- Adjusted the checkmark's size and positioning after testing because it wa difficult to see beside the constellation name.
+- Moved the checkmark to the right side of each selection box for better visibility and a cleaner layout. 
