@@ -91,3 +91,12 @@ Result: Pass
 - Verified constellation selections remained identifiable.
 - Confirmed the disclosure worked without animation.
 - No repairs were needed.
+
+# Performance Testing
+-Result: no noticeable issues
+- Recorded interactions using Chrome DevTools performance.
+- Tested the action link, constellation selection, and disclosure.
+- Interactions appeared smooth and responsive.
+- No noticeable delays or visual stuttering were observed.
+- Detailed performance metrics were not fully analyzed.
+- No changes were needed based on these observations.
