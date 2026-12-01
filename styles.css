@@ -266,17 +266,37 @@ details[open] .confirmation {
     transform: translateY(0);
   }
 }
-/* TODO: apply at least three purposeful effects across the study. */
-/* TODO: create and trigger one short, finite keyframe animation. */
-/* TODO: add a tested reduced-motion strategy that preserves all feedback. */
+
 footer {
   padding-block: 2rem;
 }
+
 @media (min-width: 48rem) {
   .specimen-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .specimen:last-child {
     grid-column: 1 / -1;
+  }
+}
+
+/* Reduce motion accessibility support */
+@media (prefers-reduced-motion: reduce) {
+  /* Remove decorative transitions */
+  .action,
+  .choice label,
+  summary {
+    transition: none;
+  }
+
+  /* Remove movement from the action control */
+  .action:hover,
+  .action:active{
+    transform: none;
+  }
+
+  /* Remove the disclosure animation */
+  details[open] .confirmation {
+    animation: none;
   }
 }

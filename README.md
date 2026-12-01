@@ -41,3 +41,7 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Added a short keyframe animation to the Orion disclosure.
 - Used opacity and transform to reveal information without unnecessarily changing document layout.
 - Set the animation to run for 300 milliseconds.
+
+- Added prefers-reduce-motion support.
+- Removed decorative transitions and movement when reduced motion is requested.
+- Preserved hover, focus, checked, and disclosure feedback without relying on animation.
