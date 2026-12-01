@@ -58,3 +58,12 @@ Result: Pass
 - The selected constellation was visually identifiable
 - Orion's Story opened and closed using Enter and Space
 - Focus indicators remained visible throughout testing.
+
+# Pointer Testing
+Result: Pass
+- Tested hover and active states on Discover Orion.
+- Confirmed constellation choices respond to hover.
+- Verified the selection checkmark updates correctly.
+- Confirmed the Orion disclosure opens and closes with a click
+- Verified the reveal animation replays every time.
+- No additional repairs were needed.
