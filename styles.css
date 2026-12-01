@@ -248,6 +248,24 @@ details[open] summary {
   color: var(--brand);
   font-size: 1.1rem;
 }
+
+/* Animate the revealed constellation information */
+details[open] .confirmation {
+  animation: revealStory 300ms ease-out;
+}
+
+/* Short fade in animation */
+@keyframes revealStory {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 /* TODO: apply at least three purposeful effects across the study. */
 /* TODO: create and trigger one short, finite keyframe animation. */
 /* TODO: add a tested reduced-motion strategy that preserves all feedback. */

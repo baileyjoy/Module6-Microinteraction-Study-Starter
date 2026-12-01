@@ -37,3 +37,7 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Styled the Orion disclosure component with default, hover, focus-visible, and open states.
 - Used the native details and summary elements to reveal constellation information without JavaScript.
 - Added visual feedback through borders, background changes, and the native disclosure indicator. 
+
+- Added a short keyframe animation to the Orion disclosure.
+- Used opacity and transform to reveal information without unnecessarily changing document layout.
+- Set the animation to run for 300 milliseconds.
