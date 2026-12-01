@@ -67,3 +67,10 @@ Result: Pass
 - Confirmed the Orion disclosure opens and closes with a click
 - Verified the reveal animation replays every time.
 - No additional repairs were needed.
+
+# Reduced-Motion Testing
+Result: Pass
+- Emulated prefers-reduced-motion: reduce in Chrome DevTools.
+- Confirmed decorative movement and animation were disabled.
+- Verified selection indicators and focus outlines remained visible. 
+- No repairs were needed.
