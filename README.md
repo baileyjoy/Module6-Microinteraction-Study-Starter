@@ -74,3 +74,12 @@ Result: Pass
 - Confirmed decorative movement and animation were disabled.
 - Verified selection indicators and focus outlines remained visible. 
 - No repairs were needed.
+
+# Responsive and Zoom Testing
+-Result: Pass
+- Tested the layout at a 320px viewport width.
+- Tested the website at 200% browser zoom.
+- Confirmed all three specimen remained readable and usable.
+- No horizontal scrolling, overlapping content, or clipping.
+- All interactions continued working correctly.
+- No repairs were needed.
