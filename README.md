@@ -83,3 +83,11 @@ Result: Pass
 - No horizontal scrolling, overlapping content, or clipping.
 - All interactions continued working correctly.
 - No repairs were needed.
+
+# Effects off Testing
+-Result: Pass
+- Temporarily disabled decorative CSS effects in Chrome DevTools.
+- Confirmed Discover Orion remained readable and functional.
+- Verified constellation selections remained identifiable.
+- Confirmed the disclosure worked without animation.
+- No repairs were needed.
