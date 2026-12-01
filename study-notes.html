@@ -157,7 +157,7 @@
                 </td>
             </tr>
         </table>
-        
+
         <h2>3. Effects inventory</h2>
         <table>                
             <tr>
@@ -167,28 +167,60 @@
                 <th>MDN source</th>
             </tr>
             <tr>
-                <td>Pseudo-element</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Pseudo-element: .action::after</td>
+                <td>Adds a decorative star shape beside the Discover Orion link text 
+                    to reinforce the astronomy theme.
+                </td>
+                <td>The link text already communicates the action. Removing the pseudo-element 
+                    does not prevent visitors from using the link.
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::after">
+                        MDN ::after
+                    </a>
+                </td>
             </tr>
             <tr>
-                <td>Effect 1</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Effect 1: clip-path on .action::after</td>
+                <td>
+                    Creates a star shape from a decorative pseudo-element without requiring an image.
+                </td>
+                <td>When clip-path is unavailable, the decorative shape may appear differently. 
+                    The Discover Orion text remains readable and the link still works.
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/clip-path">
+                        MDN: clip-path
+                    </a>
+                </td>
             </tr>
             <tr>
-                <td>Effect 2</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Effect 2: box-shadow on 
+                    .action:hover and selected choices
+                </td>
+                <td>Adds visual depth and helps emphasize hover and selected states.</td>
+                <td>Without shadows, the controls still communicate their states through borders,
+                    checkmark, labels, and other visual cues. 
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow">
+                        MDN: box-shadow
+                    </a>
+                </td>
             </tr>
             <tr>
-                <td>Effect 3</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Effect 3: linear-gradient on .confirmation</td>
+                <td>Adds subtle depth to the revealed Orion information and helps 
+                    distinguish the confirmation panel from the surrounding page.
+                </td>
+                <td>A solid background color provides a fallback if the gradient 
+                    is unavailable. The information remains readable without the decorative effect.
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/linear-gradient">
+                        MDN: linear-gradient()
+                    </a>
+                </td>
             </tr>
         </table>
         <h2>4. Motion and CSS explanation</h2>
