@@ -224,11 +224,50 @@
             </tr>
         </table>
         <h2>4. Motion and CSS explanation</h2>
-        <p><strong>Transition 1:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Transition 2:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Keyframe animation:</strong> [Name, waypoints, trigger, iteration count, and purpose]</p>
-        <p><strong>Why these properties:</strong> [Connect choices to layout/paint/composition.]</p>
-        <p><strong>Reduced-motion alternative:</strong> [What is removed/replaced and how feedback remains.]</p>
+
+        <p>
+            <strong>Transition 1:</strong>
+             The .action selector uses transitions for transform, background-color, 
+             and box-shadow over 200 milliseconds with ease timing. Hovering over 
+             Discover Orion changes its appearance and moves it slightly upward. The 
+             transition helps communicate that the link is interactive.
+            </p>
+
+        <p>
+            <strong>Transition 2:</strong>
+            The .choice label selector uses transitions for background-color, border-color, 
+            and box-shadow over 200 milliseconds with ease timing. Hovering over or selecting 
+            a constellation changes the appearance of its selection box. This helps visitors recognize 
+            the available choices and identify their selected option.
+        </p>
+
+        <p>
+            <strong>Keyframe animation:</strong>
+             The revealStory animation runs when the Orion disclosure is opened. It begins with 
+             opacity at 0 and a downward translation of 8px, then ends with opacity at 1 and the content 
+             in its normal position. The animation lasts 300 milliseconds, uses ease out timing, and runs once per 
+             opening rather than looping continuously. This creates a short visual introduction 
+             to the revealed information.
+        </p>
+
+        <p>
+            <strong>Why these properties:</strong>
+             I used opacity and transform for the keyframe animation because they can often be handled efficiently 
+             during compositing without repeatedly changing the document's layout. Background color, border-color, 
+             and box-shadow provide visual feedback but can require painting. I avoided animating layout 
+             related properties such as width and height because they could cause additional layout work.
+             The animations are short to avoid unnecessary movement or distraction. 
+        </p>
+
+        <p>
+            <strong>Reduced-motion alternative:</strong>
+             I added a prefers-reduced-motion media query that removes decorative transitions, 
+             button movement, and the Orion disclosure animation when reduced motion is 
+             requested. The controls still change appearance immediately, and focus outlines, 
+             selection checkmark, borders, and disclosure content remain visible. 
+             This preserves interaction feedback without requiring animation. 
+        </p>
+
         <h2>5. Test record</h2>
         <table>
             <tr>
