@@ -196,14 +196,57 @@ footer {
   font-size: 1.1rem;
   font-weight: 700;
 }
-/* TODO: visible input focus and persistent selected state that is not color-only. */
+/*Default closed state*/
 summary {
   cursor: pointer;
   font-weight: 700;
-}
-.confirmation {
-  margin-top: 0.75rem;
   padding: 1rem;
+  background-color: #304766;
+  border: 2px solid #8192ad;
+  border-radius: 0.5rem;
+  color: var(--accent);
+
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+/* Hover state */
+summary:hover {
+  background-color: #405a71;
+  border-color: var(--brand);
+}
+
+/* Keyboard focus state */
+summary:focus-visible{
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+  text-decoration: underline;
+}
+
+/* Open State */
+details[open] summary {
+  background-color: #405a7a;
+  border-color: var(--brand);
+  border-bottom-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* Revealed information */
+.confirmation {
+  margin-top: 0;
+  padding: 1.25rem;
+  background-color: #1a2b45;
+  border: 2px solid var(--brand);
+  border-top: 0;
+  border-radius: 0 0 0.5rem 0.5rem;
+  line-height: 1.6;
+}
+
+/* Highlight the revealed heading */
+.confirmation strong {
+  color: var(--brand);
+  font-size: 1.1rem;
 }
 /* TODO: apply at least three purposeful effects across the study. */
 /* TODO: create and trigger one short, finite keyframe animation. */

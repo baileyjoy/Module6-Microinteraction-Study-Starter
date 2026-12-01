@@ -33,3 +33,7 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Added a checkmark to make the selected option easier to identify.
 - Adjusted the checkmark's size and positioning after testing because it wa difficult to see beside the constellation name.
 - Moved the checkmark to the right side of each selection box for better visibility and a cleaner layout. 
+
+- Styled the Orion disclosure component with default, hover, focus-visible, and open states.
+- Used the native details and summary elements to reveal constellation information without JavaScript.
+- Added visual feedback through borders, background changes, and the native disclosure indicator. 
