@@ -45,3 +45,16 @@ A responsive, one page CSS micro-interaction study with a celestial theme. The p
 - Added prefers-reduce-motion support.
 - Removed decorative transitions and movement when reduced motion is requested.
 - Preserved hover, focus, checked, and disclosure feedback without relying on animation.
+
+- Conducted keyboard testing of all three specimens.
+- Checked focus visibility, keyboard activation, radio-group navigation, and disclosure controls. 
+
+# --- Testing ---
+# Keyboard Testing
+Result: Pass
+- Tested all three specimens using only the keyboard
+- Discovered Orion displayed a visible focus indicator and activated with Enter
+- Constellation choices responded to arrow keys
+- The selected constellation was visually identifiable
+- Orion's Story opened and closed using Enter and Space
+- Focus indicators remained visible throughout testing.
