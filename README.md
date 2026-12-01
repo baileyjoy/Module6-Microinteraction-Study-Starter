@@ -100,3 +100,8 @@ Result: Pass
 - No noticeable delays or visual stuttering were observed.
 - Detailed performance metrics were not fully analyzed.
 - No changes were needed based on these observations.
+
+# Links
+https://baileyjoy.github.io/Module6-Microinteraction-Study-Starter/
+
+https://github.com/baileyjoy/Module6-Microinteraction-Study-Starter
