@@ -30,7 +30,11 @@
     </head>
     <body>
         <h1>Microinteraction Study Notes</h1>
-        <p><strong>Student:</strong> [Name] &nbsp; <strong>Study context:</strong> [Context]</p>
+        <p><strong>Student:</strong> Bailey Wheatman &nbsp;
+            <strong>Study context:</strong>The Midnight Observatory, an 
+             astronomy themed micro-interaction study featuring navigation, constellation 
+             selection, and information disclosure.
+        </p>
         <h2>1. Purpose and semantic baseline</h2>
         <table>
             <tr>
@@ -41,23 +45,48 @@
             </tr>
             <tr>
                 <td>Action</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>The Discover Orion link helps visitors begin exploring the night sky 
+                    by directing them to information about a constellation.
+                </td>
+                <td>
+                    I used an anchor element because the interaction navigates to another section of 
+                    the webpage. A link is appropriate for navigation and can be activated using 
+                    the keyboard.
+                </td>
+                <td>
+                    Without CSS, the link remains visible and clickable. Visitors can still navigate 
+                    to the Orion section.
+                </td>
             </tr>
             <tr>
                 <td>Selection/status</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Visitors can choose which constellation they would like to observe. 
+                    The selected state provides feedback about their choice.
+                </td>
+                <td>I used radio inputs with labels inside a fieldset and legend.
+                    Radio buttons allow visitors to select one option from a group, while the fieldset 
+                    and legend identify the purpose of the choices.
+                </td>
+                <td>Without CSS, the radio buttons and their labels remain visible and 
+                    functional. Visitors can still select a constellation and identify which 
+                    option is selected.
+                </td>
             </tr>
             <tr>
                 <td>Disclosure/confirmation</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Visitors can reveal additional information about Orion without 
+                    leaving the page. The expanded content confirms that the information has 
+                    been revealed.
+                </td>
+                <td>I used the native details and summary elements because they provide a 
+                    built in expandable section without JavaScript.
+                </td>
+                <td>Without CSS, visitors can still open and close the disclosure. The 
+                    constellation information remains readable when expanded.
+                </td>
             </tr>            
         </table>
+        
         <h2>2. State map</h2>
         <table>
             <tr>

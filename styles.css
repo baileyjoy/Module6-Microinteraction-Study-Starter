@@ -237,6 +237,7 @@ details[open] summary {
   margin-top: 0;
   padding: 1.25rem;
   background-color: #1a2b45;
+  background-image: linear-gradient(135deg, #1a2b45, #304766);
   border: 2px solid var(--brand);
   border-top: 0;
   border-radius: 0 0 0.5rem 0.5rem;
